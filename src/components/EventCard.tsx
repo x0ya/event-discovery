@@ -19,19 +19,20 @@ const EventCard = ({ event }: Props) => {
       <Card.Root>
         <Image src={stockImg} />
         <Card.Body>
-          <HStack>
-            <Text key={event.id}>
-              {event.date} {event.time}
-            </Text>
+          <HStack justifyContent="space-between">
+            <Text>{event.date}</Text>
+            <Text>{event.time}</Text>
           </HStack>
-          <HStack>
-            <Text key={event.id}>
-              {event.location} {event.category}
-            </Text>
+          <HStack justifyContent="space-between">
+            <Text>{event.location}</Text>
+            <Text>{event.category}</Text>
           </HStack>
 
-          <Heading key={event.id}>
-            {event.title} <Text fontSize="xl" fontWeight="thin">{event.description}</Text>
+          <Heading>
+            {event.title}{" "}
+            <Text fontSize="xl" fontWeight="thin">
+              {event.description}
+            </Text>
           </Heading>
         </Card.Body>
       </Card.Root>
