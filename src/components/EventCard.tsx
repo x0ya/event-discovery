@@ -1,27 +1,33 @@
-import { Card, Heading, HStack, Text } from "@chakra-ui/react";
+import { Card, Heading, HStack, Image, Text } from "@chakra-ui/react";
 import { eventList } from "../data/eventList";
+import stockImg from "../assets/stock-img.jpg";
 
 const EventCard = () => {
   return (
     <>
-      {eventList.map((Events) => (
-        <Card.Root>
-          <Card.Body>
-            <HStack>
-              <HStack>
-                <Text>{Events.date}</Text>
-                <Text>{Events.time}</Text>
-              </HStack>
-              <HStack>
-                <Text>{Events.location}</Text>
-                <Text>{Events.category}</Text>
-              </HStack>
-            </HStack>
-            <Heading key={Events.id}>{Events.title}</Heading>
-            <Text key={Events.id}>{Events.description}</Text>
-          </Card.Body>
-        </Card.Root>
-      ))}
+      <Image src={stockImg} />
+      <Card.Root>
+        <Card.Body>
+          <HStack>
+            {eventList.map((Events) => (
+              <Text key={Events.id}>
+                {Events.date} {Events.time}
+              </Text>
+            ))}
+          </HStack>
+          <HStack>
+            {eventList.map((Events) => (
+              <Text key={Events.id}>
+                {Events.location} {Events.category}
+              </Text>
+            ))}
+          </HStack>
+
+          {eventList.map(Events => <Heading key={Events.id}>
+            {Events.title} <Text>{Events.description}</Text>
+          </Heading>)}
+        </Card.Body>
+      </Card.Root>
     </>
   );
 };

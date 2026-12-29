@@ -56,11 +56,11 @@ export const eventList = [
      category: "Agriculture"
     },
     {id: 8,
-     title: "Sunburn festival",
-     description: "A EDM festival",
+     title: "Mechanical Meet",
+     description: "A meet for mechanical engineers",
      date: "08-01-2027",
      time: "20:00 PM",
      location: "Navi Mumbai",
-     category: "Music"
+     category: "Engineering"
     },
 ]
