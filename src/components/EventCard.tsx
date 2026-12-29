@@ -1,7 +1,7 @@
 import { Card, Heading, HStack, Image, Text } from "@chakra-ui/react";
 import stockImg from "../assets/stock-img.jpg";
 
-export interface Props {
+export interface Events {
   event: {
     id: number;
     title: string;
@@ -13,7 +13,7 @@ export interface Props {
   };
 }
 
-const EventCard = ({ event }: Props) => {
+const EventCard = ({ event }: Events) => {
   return (
     <>
       <Card.Root>
