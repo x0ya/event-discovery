@@ -1,5 +1,7 @@
-import { Grid, GridItem } from "@chakra-ui/react";
+import { Grid, GridItem, SimpleGrid } from "@chakra-ui/react";
 import NavBar from "./components/NavBar";
+import CategorySelector from "./components/CategorySelector";
+import EventsGrid from "./components/EventsGrid";
 
 const App = () => {
   return (
@@ -16,8 +18,12 @@ const App = () => {
       <GridItem area="nav">
         <NavBar></NavBar>
       </GridItem>
-      <GridItem area="aside"></GridItem>
-      <GridItem area="main"></GridItem>
+      <GridItem area="aside"  hideBelow="lg" paddingX={5}>
+        <CategorySelector></CategorySelector>
+      </GridItem>
+      <GridItem area="main">
+        <EventsGrid></EventsGrid>
+      </GridItem>
     </Grid>
   );
 };
