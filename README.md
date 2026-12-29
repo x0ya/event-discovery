@@ -1,4 +1,4 @@
-#Event Discovery
+# Event Discovery
 
 A single page react app for browsing locally stored events.
 
