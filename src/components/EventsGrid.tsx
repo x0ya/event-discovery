@@ -7,7 +7,12 @@ const EventsGrid = () => {
   const skeletons = [1, 2, 3, 4, 5, 6, 7, 8];
   return (
     <>
-      <SimpleGrid padding="10px" gap={6}>
+      <SimpleGrid
+        columns={{ sm: 1, md: 2, lg: 3, xl: 4 }}
+        padding={10}
+        gap={6}
+        height="600px"
+      >
         {eventList.map((Events) => (
           <EventCardContainer key={Events.id}>
             <EventCard />
