@@ -1,31 +1,38 @@
 import { Card, Heading, HStack, Image, Text } from "@chakra-ui/react";
-import { eventList } from "../data/eventList";
 import stockImg from "../assets/stock-img.jpg";
 
-const EventCard = () => {
+export interface Props {
+  event: {
+    id: number;
+    title: string;
+    description: string;
+    date: string;
+    time: string;
+    location: string;
+    category: string;
+  };
+}
+
+const EventCard = ({ event }: Props) => {
   return (
     <>
-      <Image src={stockImg} />
       <Card.Root>
+        <Image src={stockImg} />
         <Card.Body>
           <HStack>
-            {eventList.map((Events) => (
-              <Text key={Events.id}>
-                {Events.date} {Events.time}
-              </Text>
-            ))}
+            <Text key={event.id}>
+              {event.date} {event.time}
+            </Text>
           </HStack>
           <HStack>
-            {eventList.map((Events) => (
-              <Text key={Events.id}>
-                {Events.location} {Events.category}
-              </Text>
-            ))}
+            <Text key={event.id}>
+              {event.location} {event.category}
+            </Text>
           </HStack>
 
-          {eventList.map(Events => <Heading key={Events.id}>
-            {Events.title} <Text>{Events.description}</Text>
-          </Heading>)}
+          <Heading key={event.id}>
+            {event.title} <Text fontSize="xl" fontWeight="thin">{event.description}</Text>
+          </Heading>
         </Card.Body>
       </Card.Root>
     </>

@@ -59,7 +59,7 @@ export const eventList = [
      title: "Mechanical Meet",
      description: "A meet for mechanical engineers",
      date: "08-01-2027",
-     time: "20:00 PM",
+     time: "20:00",
      location: "Navi Mumbai",
      category: "Engineering"
     },

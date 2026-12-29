@@ -1,4 +1,4 @@
-import { List, ListItem } from "@chakra-ui/react";
+import { Button, List, ListItem } from "@chakra-ui/react";
 import { eventList } from "../data/eventList";
 
 const CategorySelector = () => {
@@ -6,7 +6,9 @@ const CategorySelector = () => {
     <>
       <List.Root listStyle="none">
         {eventList.map((Events) => (
-          <ListItem key={Events.id}>{Events.category}</ListItem>
+          <ListItem key={Events.id}>
+            <Button margin={3} variant="ghost">{Events.category}</Button>
+          </ListItem>
         ))}
       </List.Root>
     </>
