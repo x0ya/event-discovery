@@ -2,70 +2,44 @@
 
 A single page react app for browsing locally stored events.
 
-## Name
+## Introduction
+**Name:** Aditya Redekar
 
+**Internship:** Frontend Developer Intern
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features completed
+- Grid of 8 events showing date, time, location, category, title and description
+- Filter by category
+- Responsive grid layout
 
-## Expanding the ESLint configuration
+## Technologies 
+- React and Typescript
+- Vite
+- Chakra UI
+- React Icons
+- npm
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+## Installation
+**Prerequisites:** Node, npm, Chakra UI, vite
+```
+git clone https://github.com/x0ya/event-discovery.git
+cd event-discovery
+npm i
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+## Running the project
 ```
+npm run dev
+```
+
+Open the address shown in terminal
+
+## Limitations and bugs
+- Search bar is visual only
+- A reload is need to clear category filter
+- No filter for location and date
+- No registration form
+
+## My decisions
+- I used react as I'm trying to build and improve my skills in it.
+- I used Chakra UI as I'm familiar with it
